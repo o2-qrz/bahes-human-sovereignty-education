@@ -371,5 +371,5 @@ Exporting sovereign educational outcomes onto the level of full-scale public inf
 
 
 ******
-
+<img src="48.jpg" width="100%"><br><br>
 
