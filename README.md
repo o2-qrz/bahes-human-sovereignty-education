@@ -1,4 +1,4 @@
-yHuman Sovereignty Education & Macroeconomic Optimization
+Human Sovereignty Education & Macroeconomic Optimization
 
 The Historical Evolution of American Education
 
